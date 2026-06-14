@@ -1,0 +1,6 @@
+.output
+.turbo
+bun.lock
+dist
+node_modules
+routeTree.gen.ts

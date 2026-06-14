@@ -1,0 +1,8 @@
+.DS_Store
+.env.local
+.env.*.local
+.output
+.turbo
+*.tsbuildinfo
+dist
+node_modules
